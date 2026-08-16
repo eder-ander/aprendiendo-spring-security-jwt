@@ -1,10 +1,6 @@
 package intisoft2025.aprenderspringsecurity.entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -22,6 +18,8 @@ public class Empleado {
     private String nombre;
     private String username;
     private String password;
+
+    @Enumerated(EnumType.STRING)
     private Rol rol;
 
     public Empleado(){}
