@@ -22,5 +22,7 @@ public class Empleado {
     @Enumerated(EnumType.STRING)
     private Rol rol;
 
-    public Empleado(){}
+    public Empleado(){
+        System.out.println("Empleado creado");
+    }
 }
