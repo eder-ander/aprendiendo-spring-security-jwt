@@ -30,6 +30,5 @@ public class CustomUserDetailsService implements UserDetailsService {
                 .password(empleado.getPassword())
                 .roles(empleado.getRol().name())
                 .build();
-
     }
 }
