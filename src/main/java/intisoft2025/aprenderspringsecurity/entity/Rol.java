@@ -1,5 +1,5 @@
 package intisoft2025.aprenderspringsecurity.entity;
 
 public enum Rol {
-    USER, ADMIN
+    USER, ADMIN, SUPERADMIN
 }
